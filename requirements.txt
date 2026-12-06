@@ -1,0 +1,10 @@
+numpy
+scipy
+pandas
+statsmodels
+scikit-learn
+scikit-optimize   # use >=0.10 with NumPy >=1.24
+dask
+tqdm
+nats_bench        # NAS-Bench-201 / NATS-Bench API
+bohb-hpo==0.5.2   # BOHB baseline (examples/eval_model_quality_BOHB*.py)

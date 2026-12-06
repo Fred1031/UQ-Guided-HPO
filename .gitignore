@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Editors / OS
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Experiment outputs (driver logs go to ../EXP or ../EXP-Learning)
+EXP*/
+experiments/
+*.log
+parse_out.txt
+exp_results.txt
+
+# Datasets and benchmark files (download separately, see README)
+data/*.csv
+year_prediction.csv
+YearPredictionMSD*
+NATS-*
+*.pickle.pbz2
